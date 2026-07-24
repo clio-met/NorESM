@@ -47,8 +47,8 @@ path = ccs_config
 #url = https://github.com/mvertens/ccs_config_cesm.git
 #fxtag = ccs_config_noresm0.0.65
 #branch is feature/ww3_winds_for_clio
-url = https://github.com/mvertens/ccs_config_cesm.git
-fxtag = adb5b4c0d
+url = https://github.com/clio-met/ccs_config_noresm.git
+fxtag = bbc49ae2aca71b2e3b69813ef9c5ea365561fd7c
 fxrequired = ToplevelRequired
 fxDONOTUSEurl = https://github.com/NorESMhub/ccs_config_noresm.git
 
