@@ -48,7 +48,8 @@ path = ccs_config
 #fxtag = ccs_config_noresm0.0.65
 #branch is feature/ww3_winds_for_clio
 url = https://github.com/clio-met/ccs_config_noresm.git
-fxtag = bbc49ae2aca71b2e3b69813ef9c5ea365561fd7c
+#fxtag = bbc49ae2aca71b2e3b69813ef9c5ea365561fd7c
+fxtag = 6c801e31f36a0737cf6e64976321f0e993622ac9
 fxrequired = ToplevelRequired
 fxDONOTUSEurl = https://github.com/NorESMhub/ccs_config_noresm.git
 
@@ -80,7 +81,8 @@ path = components/cdeps
 #fxtag = cdeps1.0.88_noresm_v2
 #branch is feature/ww3_winds_for_clio
 url = https://github.com/mvertens/CDEPS.git
-fxtag = 42aa7c5
+#fxtag = 42aa7c5
+fxtag = b3f27f957a4dd6e85a28b43618bd525b8f985874
 fxrequired = ToplevelRequired
 fxDONOTUSEurl = https://github.com/NorESMhub/CDEPS.git
 
@@ -97,8 +99,9 @@ fxDONOTUSEurl = https://github.com/NorESMhub/CMEPS.git
 path = components/ww3
 #url = https://github.com/NorESMhub/WW3_interface.git
 #fxtag = ww3_interface_noresm0.0.18
-#branch is feature/add_bounc
+#branch is feature/add_bounci
 url = https://github.com/mvertens/WW3_interface.git
-fxtag = e2453c9
+#fxtag = e2453c9
+fxtag = d8186fa4a860618d4390d67622e4b9cc3eb348b0
 fxrequired = ToplevelRequired
 fxDONOTUSEurl = https://github.com/NorESMhub/WW3_interface.git
