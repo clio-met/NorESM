@@ -102,6 +102,6 @@ path = components/ww3
 #branch is feature/add_bounci
 url = https://github.com/mvertens/WW3_interface.git
 #fxtag = e2453c9
-fxtag = d8186fa4a860618d4390d67622e4b9cc3eb348b0
+fxtag = 518b614f68d663d5b9651e808e04fc3b3222849a
 fxrequired = ToplevelRequired
 fxDONOTUSEurl = https://github.com/NorESMhub/WW3_interface.git
